@@ -117,7 +117,7 @@ const Sobre = () => {
                 </p>
                 <p className="text-white/70 leading-relaxed mb-4">
                   Especialista em programação CAM para fresamento 3, 4 e 5 eixos simultâneos em
-                  NX CAM, PowerMill e HyperMILL. Experiência em desenvolvimento de pós-processadores
+                  diferentes plataformas CAM. Experiência em desenvolvimento de pós-processadores
                   customizados e simulação de máquinas CNC.
                 </p>
                 <a

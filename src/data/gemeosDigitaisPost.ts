@@ -5,7 +5,7 @@ export const gemeosDigitaisPost: BlogPost = {
   title: "Gêmeos Digitais na Usinagem CNC: o que são, como funcionam e quando valem a pena",
   seoTitle: "Gêmeos Digitais na Usinagem CNC: guia prático",
   seoKeywords:
-    "gêmeos digitais, gêmeo digital, gêmeos digitais usinagem, gêmeo digital CNC, gêmeo digital máquina CNC, simulação de máquina, machine kit NX CAM, Vericut, simulação código G, indústria 4.0",
+    "gêmeos digitais, gêmeo digital, gêmeos digitais usinagem, gêmeo digital CNC, gêmeo digital máquina CNC, simulação de máquina, machine kit software CAM, Vericut, simulação código G, indústria 4.0",
   excerpt:
     "Guia prático sobre gêmeos digitais aplicados à usinagem CNC: o que compõe o gêmeo digital de uma máquina, a diferença para a simulação CAM comum, como ele é construído e quando o investimento compensa.",
   category: "Gêmeo Digital",
@@ -33,7 +33,7 @@ export const gemeosDigitaisPost: BlogPost = {
   <li><strong>Geometria dos componentes</strong> — mesa, cabeçote, fuso, carenagens, trocador e tudo que pode colidir.</li>
   <li><strong>Cinemática real</strong> — a cadeia de eixos (por exemplo, mesa basculante e rotativa ou cabeçote articulado), os centros de rotação e as distâncias entre eles.</li>
   <li><strong>Limites de curso</strong> — os fins de curso de cada eixo linear e rotativo, que definem se a trajetória é fisicamente possível.</li>
-  <li><strong>Comportamento do comando</strong> — como o Siemens Sinumerik, o Heidenhain ou o Fanuc interpretam o programa: planos inclinados, transformações de 5 eixos, ciclos e funções específicas.</li>
+  <li><strong>Comportamento do comando</strong> — como o SINUMERIK, o Heidenhain ou o Fanuc interpretam o programa: planos inclinados, transformações de 5 eixos, ciclos e funções específicas.</li>
   <li><strong>Pós-processador correspondente</strong> — o mesmo que gera o código que vai para a máquina. Se o pós da simulação for diferente do pós da produção, a simulação deixa de representar a realidade.</li>
   <li><strong>Ferramentas e porta-ferramentas reais</strong> — com balanço, diâmetros e cones como estão no magazine, não versões genéricas.</li>
   <li><strong>Fixação e bruto</strong> — morsas, placas, dispositivos e o material de partida modelados como estão montados.</li>
@@ -47,7 +47,7 @@ export const gemeosDigitaisPost: BlogPost = {
   <li><strong>Simulação de máquina baseada na trajetória</strong> — adiciona o modelo da máquina e mostra os eixos se movendo, mas ainda a partir dos dados internos do CAM, antes do pós-processador.</li>
   <li><strong>Simulação do código NC pós-processado</strong> — lê o programa exatamente como ele vai para o comando e move a máquina virtual a partir dele. É aqui que aparecem erros de pós, de plano inclinado, de sentido de rotação ou de limite de curso.</li>
 </ul>
-<p>Um gêmeo digital de verdade trabalha no terceiro nível. No NX CAM isso é feito com <a href="/blog/machine-kits-nx-cam-gemeo-digital">Machine Kits</a> (modelo, cinemática, pós e configuração do controlador); no hyperMILL, com a simulação de máquina baseada no código NC; e softwares dedicados como o <a href="/blog/importancia-software-cav-vericut-usinagem-cnc">Vericut</a> fazem a verificação independente do código G.</p>
+<p>Um gêmeo digital completo pode ser construído com Machine Kits (modelo, cinemática, pós-processador e configuração do controlador). Algumas plataformas CAM também oferecem simulação da máquina baseada no código NC; softwares dedicados, como o <a href="/blog/importancia-software-cav-vericut-usinagem-cnc">Vericut</a>, permitem verificar o código G de forma independente.</p>
 
 <h2>Como um gêmeo digital de máquina é construído</h2>
 <p>Na FANAXIS, a construção segue uma sequência que prioriza a correspondência com a máquina real:</p>
@@ -65,7 +65,7 @@ export const gemeosDigitaisPost: BlogPost = {
 <p>O ganho do gêmeo digital não é só evitar batida. Como o programa pode ser testado sem ocupar a máquina, dá para experimentar estratégias mais agressivas com segurança. Dois exemplos de projetos da FANAXIS:</p>
 <ul>
   <li><strong>Rotor macho (material 1045)</strong> — o processo foi reprogramado e validado na simulação, com desbaste em 4 eixos simultâneos. O tempo de usinagem caiu de <strong>7 h para 3 h</strong> (−57%).</li>
-  <li><strong>Ferramenta de estampo em P20</strong> — reprogramação com simulação no NX CAM antes da usinagem real. O ciclo passou de <strong>4 h para 2,5 h</strong> (−37,5%).</li>
+  <li><strong>Ferramenta de estampo em P20</strong> — reprogramação com simulação no software CAM antes da usinagem real. O ciclo passou de <strong>4 h para 2,5 h</strong> (−37,5%).</li>
 </ul>
 <p>Os vídeos dos dois casos, da simulação à peça na máquina, estão na <a href="/#projetos">página inicial</a>.</p>
 
@@ -93,15 +93,15 @@ export const gemeosDigitaisPost: BlogPost = {
 <h3>Gêmeo digital substitui o tryout na máquina?</h3>
 <p>Reduz muito, mas não elimina a necessidade de procedimentos de segurança. A primeira execução de um programa novo continua exigindo atenção do operador; a diferença é que os erros de programa, de pós e de colisão já foram resolvidos antes.</p>
 <h3>Preciso trocar meu software CAM?</h3>
-<p>Não necessariamente. NX CAM e hyperMILL têm simulação de máquina baseada em código NC, e o Vericut pode verificar programas vindos de qualquer CAM. O caminho certo depende do que a empresa já usa.</p>
+<p>Não necessariamente. Algumas plataformas CAM oferecem simulação de máquina baseada em código NC, e o Vericut pode verificar programas gerados por diferentes sistemas. O caminho certo depende do que a empresa já usa.</p>
 <h3>Quais comandos podem ser simulados?</h3>
-<p>Os mais comuns nos centros de usinagem do Brasil, como Siemens Sinumerik, Heidenhain e Fanuc, desde que o pós-processador e a configuração do controlador estejam alinhados com a máquina.</p>
+<p>Os mais comuns nos centros de usinagem do Brasil, como SINUMERIK, Heidenhain e Fanuc, desde que o pós-processador e a configuração do controlador estejam alinhados com a máquina.</p>
 <h3>Quanto tempo leva para criar o gêmeo digital de uma máquina?</h3>
 <p>Depende da máquina, da documentação disponível e de quanto do pós-processador já existe. Depois de uma análise inicial, é possível definir o escopo e o prazo com precisão.</p>
 
 <h2>Conclusão</h2>
 <p>Gêmeos digitais deixam de ser jargão quando aplicados ao que acontece no chão de fábrica: programas que entram na máquina já validados, sem surpresas de colisão ou de curso, e espaço para otimizar o ciclo com segurança. O que define o resultado não é o software escolhido, e sim a fidelidade entre a máquina virtual e a real.</p>
-<p>A FANAXIS cria e mantém gêmeos digitais de máquinas CNC, com Machine Kits no NX CAM, pós-processadores e simulação em hyperMILL e Vericut. Conheça o serviço de <a href="/servicos/gemeo-digital">gêmeos digitais para usinagem CNC</a> ou <a href="/#contato">fale com a gente</a> sobre a sua máquina.</p>
+<p>A FANAXIS cria e mantém gêmeos digitais de máquinas CNC, com Machine Kits, pós-processadores e simulação de programas CNC com ferramentas CAM e Vericut. Conheça o serviço de <a href="/servicos/gemeo-digital">gêmeos digitais para usinagem CNC</a> ou <a href="/#contato">fale com a gente</a> sobre a sua máquina.</p>
 <p><strong>We CAM go further.</strong></p>
 `,
 };

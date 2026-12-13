@@ -10,11 +10,11 @@ const ProgramacaoCADCAM = () => {
       <Helmet>
         <title>Programação CAD/CAM/CNC | Fanaxis - Usinagem de Alta Performance</title>
         <link rel="canonical" href="https://www.fanaxis.com.br/servicos/programacao-cam" />
-        <meta name="description" content="Programação CAD/CAM/CNC profissional para fresamento 3, 4 e 5 eixos simultâneos. NX CAM, PowerMill e HyperMILL. Redução de tempo de ciclo e otimização de processos. Fale com a Fanaxis." />
+        <meta name="description" content="Programação CAD/CAM/CNC profissional para fresamento 3, 4 e 5 eixos simultâneos, com diferentes ambientes CAM. Redução de tempo de ciclo e otimização de processos. Fale com a Fanaxis." />
 
         {/* Open Graph */}
         <meta property="og:title" content="Programação CAD/CAM/CNC | Fanaxis" />
-        <meta property="og:description" content="Programação CAD/CAM/CNC profissional para fresamento 3, 4 e 5 eixos simultâneos. NX CAM, PowerMill e HyperMILL." />
+        <meta property="og:description" content="Programação CAD/CAM/CNC profissional para fresamento 3, 4 e 5 eixos simultâneos com diferentes ambientes CAM." />
         <meta property="og:image" content="https://www.fanaxis.com.br/og-fanaxis.jpg" />
         <meta property="og:url" content="https://www.fanaxis.com.br/servicos/programacao-cam" />
         <meta property="og:type" content="website" />
@@ -24,7 +24,7 @@ const ProgramacaoCADCAM = () => {
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Programação CAD/CAM/CNC",
-          "description": "Programação CAM profissional para fresamento 3, 4 e 5 eixos simultâneos em NX CAM, PowerMill e HyperMILL. Otimização de percursos de ferramenta, redução de tempo de ciclo e pós-processadores customizados.",
+          "description": "Programação CAM profissional para fresamento 3, 4 e 5 eixos simultâneos em diferentes plataformas CAM. Otimização de percursos de ferramenta, redução de tempo de ciclo e pós-processadores customizados.",
           "url": "https://www.fanaxis.com.br/servicos/programacao-cam",
           "provider": {
             "@type": "Organization",
@@ -48,7 +48,7 @@ const ProgramacaoCADCAM = () => {
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
-                  "name": "Pós-processadores customizados Fanuc, Siemens e Heidenhain"
+                  "name": "Pós-processadores customizados para diversos controles CNC"
                 }
               },
               {
@@ -75,7 +75,7 @@ const ProgramacaoCADCAM = () => {
           </h1>
           <p className="text-lg text-white/70 mb-8 max-w-3xl leading-relaxed">
             Programação CAM de alta performance para fresamento 3, 4 e 5 eixos simultâneos.
-            Trabalhamos com NX CAM, PowerMill e HyperMILL para entregar percursos de ferramenta
+            Trabalhamos com diferentes plataformas CAM para entregar percursos de ferramenta
             otimizados que reduzem tempo de ciclo e aumentam a produtividade da sua produção.
           </p>
 
@@ -100,13 +100,12 @@ const ProgramacaoCADCAM = () => {
               <p className="text-white/70 leading-relaxed mb-4">
                 A programação CAM (Computer-Aided Manufacturing) é o processo de transformar modelos 3D em
                 percursos de ferramenta que guiam a máquina CNC para usinar peças com precisão micrométrica.
-                A Fanaxis domina as principais plataformas do mercado — NX CAM, PowerMill e HyperMILL — para
+                A Fanaxis trabalha com diferentes plataformas CAM para
                 atender desde peças simples até geometrias complexas com superfícies livres.
               </p>
               <p className="text-white/70 leading-relaxed mb-4">
                 Nossa expertise abrange programação posicionada (3+2) e simultânea de 5 eixos, torneamento CNC
-                com ciclos otimizados, e desenvolvimento de pós-processadores customizados para controles Fanuc,
-                Siemens e Heidenhain.
+                com ciclos otimizados e desenvolvimento de pós-processadores customizados para diversos controles CNC.
               </p>
             </div>
 

@@ -3,8 +3,8 @@ import { useLang, tr } from "@/lib/useLang";
 /* Faixa de credibilidade técnica: só nomes em texto (sem logos de terceiros) */
 const groups = [
   { label: { pt: "Máquinas", en: "Machines", de: "Maschinen", it: "Macchine" }, items: ["Hermle", "DMG MORI", "Grob", "Mazak", "Okuma"] },
-  { label: { pt: "Comandos", en: "CNC controls", de: "Steuerungen", it: "Controlli CNC" }, items: ["Siemens Sinumerik", "Heidenhain", "Fanuc"] },
-  { label: { pt: "Softwares", en: "Software", de: "Software", it: "Software" }, items: ["NX CAM", "hyperMILL", "PowerMill", "Vericut", "Fusion 360"] },
+  { label: { pt: "Comandos", en: "CNC controls", de: "Steuerungen", it: "Controlli CNC" }, items: ["SINUMERIK", "Heidenhain", "Fanuc"] },
+  { label: { pt: "Softwares", en: "Software", de: "Software", it: "Software" }, items: ["Programação CAM", "Simulação CAM", "Pós-processamento", "Vericut", "Fusion 360"] },
 ];
 
 const TechStrip = () => {

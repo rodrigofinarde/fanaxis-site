@@ -17,7 +17,7 @@ const metrics = [
     label: { pt: "Posicionado e simultâneo", en: "Indexed and simultaneous", de: "Angestellt und simultan", it: "Posizionato e simultaneo" },
   },
   {
-    value: { pt: "NX · hyperMILL", en: "NX · hyperMILL", de: "NX · hyperMILL", it: "NX · hyperMILL" },
+    value: { pt: "CAM · 5 eixos", en: "CAM · 5-axis", de: "CAM · 5 Achsen", it: "CAM · 5 assi" },
     label: { pt: "Programação e pós-processadores", en: "Programming and post-processors", de: "Programmierung und Postprozessoren", it: "Programmazione e post-processori" },
   },
 ];
@@ -85,7 +85,7 @@ const HeroSection = () => {
                 <div className="flex items-center justify-between px-3 py-2 border-b border-white/10 bg-[#141414] font-mono text-[10px] md:text-xs tracking-wider uppercase text-white/60">
                   <span className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#FE731A] animate-pulse" aria-hidden="true" />
-                    Simulação · NX CAM / hyperMILL
+                    Simulação CAM · 5 eixos
                   </span>
                   <span className="hidden xl:inline">Gêmeo digital da máquina</span>
                 </div>
@@ -99,7 +99,7 @@ const HeroSection = () => {
                   loop
                   playsInline
                   preload="metadata"
-                  aria-label="Trechos de simulações FANAXIS no NX CAM e no hyperMILL: centros de usinagem 5 eixos, rotores, apalpamento e trajetórias de ferramenta"
+                  aria-label="Simulações FANAXIS de usinagem 5 eixos, rotores, apalpamento e trajetórias de ferramenta"
                 />
                 <div className="flex items-center justify-between px-3 py-2 border-t border-white/10 bg-[#141414] font-mono text-[10px] md:text-xs text-white/50">
                   <span className="hidden sm:inline">Projetos reais FANAXIS</span>

@@ -30,9 +30,9 @@ const projects = [
     metric: "Tempo de ciclo: 4h → 2,5h (−37,5%)",
     before: 4,
     after: 2.5,
-    stage: "Simulação NX CAM → usinagem real",
-    description: "Reprogramação no NX CAM. O vídeo mostra a simulação e a usinagem real da ferramenta de estampo em aço P20.",
-    software: "NX CAM",
+    stage: "Simulação CAM → usinagem real",
+    description: "Reprogramação CAM. O vídeo mostra a simulação e a usinagem real da ferramenta de estampo em aço P20.",
+    software: "Programação CAM",
   },
 ];
 

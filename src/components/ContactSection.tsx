@@ -106,7 +106,7 @@ const ContactSection = () => {
                   name="mensagem"
                   required
                   className="w-full px-3 py-2 bg-background border border-white/10 focus:border-[#FE731A] focus:outline-none transition-colors rounded-none text-sm resize-none"
-                  placeholder="Peça, material, máquina e comando (ex.: DMU 125P / Siemens 840D), tolerâncias, tempo de ciclo atual..."
+                  placeholder="Peça, material, máquina e comando (ex.: DMU 125P / CNC 840D), tolerâncias, tempo de ciclo atual..."
                 />
               </div>
 

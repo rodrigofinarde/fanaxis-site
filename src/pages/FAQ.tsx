@@ -14,12 +14,12 @@ const faqs = [
   {
     question: "O que é programação CAM?",
     answer:
-      "Programação CAM (Computer-Aided Manufacturing) é o processo de transformar modelos 3D de peças em percursos de ferramenta que guiam a máquina CNC durante a usinagem. A Fanaxis domina NX CAM, PowerMill e HyperMILL para programação em fresamento 3, 4 e 5 eixos simultâneos, além de torneamento CNC com ciclos otimizados.",
+      "Programação CAM (Computer-Aided Manufacturing) é o processo de transformar modelos 3D de peças em percursos de ferramenta que guiam a máquina CNC durante a usinagem. A Fanaxis domina diferentes plataformas CAM para programação em fresamento 3, 4 e 5 eixos simultâneos, além de torneamento CNC com ciclos otimizados.",
   },
   {
     question: "O que é um gêmeo digital CNC?",
     answer:
-      "Um gêmeo digital CNC é uma réplica virtual fiel da sua máquina-ferramenta que permite simular programas inteiros antes da usinagem real. Ele detecta colisões, violações de limites e erros de código G, eliminando riscos e protegendo sua máquina. A Fanaxis configura Machine Kits no NX CAM e integra o Vericut para máquinas 5 eixos como Hermle, DMG Mori, Grob, Mazak e Okuma.",
+      "Um gêmeo digital CNC é uma réplica virtual fiel da sua máquina-ferramenta que permite simular programas inteiros antes da usinagem real. Ele detecta colisões, violações de limites e erros de código G, eliminando riscos e protegendo sua máquina. A Fanaxis configura Machine Kits no software CAM e integra o Vericut para máquinas 5 eixos como Hermle, DMG Mori, Grob, Mazak e Okuma.",
   },
   {
     question: "Como a digitalização de processos pode ajudar minha empresa?",
@@ -29,7 +29,7 @@ const faqs = [
   {
     question: "Quais máquinas CNC vocês atendem?",
     answer:
-      "A Fanaxis atende máquinas 3, 4 e 5 eixos de diversos fabricantes, incluindo Hermle, DMG Mori, Grob, Mazak e Okuma. Temos experiência com controles Fanuc, Siemens e Heidenhain, e desenvolvemos pós-processadores customizados para cada máquina específica.",
+      "A Fanaxis atende máquinas 3, 4 e 5 eixos de diversos fabricantes, incluindo Hermle, DMG Mori, Grob, Mazak e Okuma. Temos experiência com diversos controles CNC e desenvolvemos pós-processadores customizados para cada máquina específica.",
   },
   {
     question: "Como funciona a consultoria da Fanaxis?",

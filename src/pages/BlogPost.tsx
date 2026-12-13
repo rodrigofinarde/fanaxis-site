@@ -123,7 +123,7 @@ const BlogPost = () => {
                     rel="noopener noreferrer"
                     className="text-[#FE731A] hover:underline"
                   >
-                    Siemens — fonte oficial do recurso
+                    Fonte oficial do recurso
                   </a>.
                 </>
               )}

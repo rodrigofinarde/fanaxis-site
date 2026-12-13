@@ -14,7 +14,7 @@ const steps = [
   {
     icon: Cpu,
     title: "Programação e simulação",
-    text: "Reprogramamos no NX CAM ou no hyperMILL com estratégias 3+2 ou 5 eixos simultâneos, validando colisões, cursos e transições antes de liberar.",
+    text: "Reprogramamos em plataformas CAM com estratégias 3+2 ou 5 eixos simultâneos, validando colisões, cursos e transições antes de liberar.",
   },
   {
     icon: Factory,

@@ -6,7 +6,7 @@ const services = [
     icon: Cpu,
     title: "Programação CAM",
     description:
-      "Fresamento 3, 4 e 5 eixos simultâneos em NX CAM, PowerMill e HyperMILL. Torneamento CNC com ciclos otimizados. Pós-processadores customizados para Fanuc, Siemens e Heidenhain.",
+      "Fresamento 3, 4 e 5 eixos simultâneos em diferentes plataformas CAM. Torneamento CNC com ciclos otimizados. Pós-processadores customizados para diversos controles CNC.",
   },
   {
     icon: Settings,
@@ -24,7 +24,7 @@ const services = [
     icon: Wrench,
     title: "Projeto de Dispositivos e Fixações",
     description:
-      "Dispositivos de fixação sob medida. Gabaritos de controle dimensional. Modelagem 3D em NX e Fusion 360 para manufatura e montagem (DFM/DFA).",
+      "Dispositivos de fixação sob medida. Gabaritos de controle dimensional. Modelagem 3D com ferramentas CAD e Fusion 360 para manufatura e montagem (DFM/DFA).",
   },
 ];
 

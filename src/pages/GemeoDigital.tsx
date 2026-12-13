@@ -10,8 +10,8 @@ const GemeoDigital = () => {
       <Helmet>
         <title>Gêmeos Digitais para Usinagem CNC | FANAXIS</title>
         <link rel="canonical" href="https://www.fanaxis.com.br/servicos/gemeo-digital" />
-        <meta name="description" content="Gêmeos digitais de máquinas CNC: réplica virtual com cinemática, comando e pós-processador reais para validar programas antes da usinagem. Casos reais: ciclo de 7 h para 3 h. NX CAM, hyperMILL e Vericut." />
-        <meta name="keywords" content="gêmeos digitais, gêmeo digital, gêmeos digitais usinagem, gêmeo digital CNC, gêmeo digital máquina CNC, simulação de máquina, machine kit NX CAM, Vericut" />
+        <meta name="description" content="Gêmeos digitais de máquinas CNC: réplica virtual com cinemática, comando e pós-processador reais para validar programas antes da usinagem. Casos reais: ciclo de 7 h para 3 h. Machine Kits, simulação de programas CNC e Vericut." />
+        <meta name="keywords" content="gêmeos digitais, gêmeo digital, gêmeos digitais usinagem, gêmeo digital CNC, gêmeo digital máquina CNC, simulação de máquina, Machine Kits, simulação de máquina CNC, Vericut" />
 
         {/* Open Graph */}
         <meta property="og:title" content="Gêmeos Digitais para Usinagem CNC | FANAXIS" />
@@ -26,7 +26,7 @@ const GemeoDigital = () => {
           "@type": "Service",
           "name": "Gêmeos digitais para usinagem CNC",
           "serviceType": "Gêmeo digital de máquina CNC",
-          "description": "Criação de gêmeos digitais de máquinas CNC para simulação completa, detecção de colisões, validação de programas e otimização de processos de usinagem. NX CAM Machine Kits, hyperMILL, Vericut e simulação do código NC pós-processado.",
+          "description": "Criação de gêmeos digitais de máquinas CNC para simulação completa, detecção de colisões, validação de programas e otimização de processos de usinagem. Machine Kits, simulação do código NC pós-processado e verificação com Vericut.",
           "url": "https://www.fanaxis.com.br/servicos/gemeo-digital",
           "provider": {
             "@type": "Organization",
@@ -43,7 +43,7 @@ const GemeoDigital = () => {
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
-                  "name": "Machine Kits NX CAM para simulação de máquina"
+                  "name": "Machine Kits para simulação de máquinas CNC"
                 }
               },
               {
@@ -88,7 +88,7 @@ const GemeoDigital = () => {
       "name": "Quais máquinas e comandos podem ter um gêmeo digital?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Centros de usinagem de 3, 4 e 5 eixos e tornos, inclusive máquinas mais antigas. Os comandos mais comuns são Siemens Sinumerik, Heidenhain e Fanuc. Já trabalhamos com máquinas Hermle, DMG MORI, Grob, Mazak e Okuma."
+        "text": "Centros de usinagem de 3, 4 e 5 eixos e tornos, inclusive máquinas mais antigas. Os comandos mais comuns são SINUMERIK, Heidenhain e Fanuc. Já trabalhamos com máquinas Hermle, DMG MORI, Grob, Mazak e Okuma."
       }
     },
     {
@@ -96,7 +96,7 @@ const GemeoDigital = () => {
       "name": "Preciso trocar meu software CAM para usar gêmeos digitais?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não necessariamente. Trabalhamos com NX CAM (Machine Kits) e hyperMILL, e o Vericut verifica programas de qualquer CAM. A solução é definida a partir do que a empresa já usa."
+        "text": "Não necessariamente. Trabalhamos com diferentes ambientes CAM, e o Vericut pode verificar programas gerados por vários sistemas. A solução é definida a partir do que a empresa já usa."
       }
     },
     {
@@ -124,7 +124,7 @@ const GemeoDigital = () => {
           <p className="text-lg text-white/70 mb-8 max-w-3xl leading-relaxed">
             Criamos gêmeos digitais de máquinas CNC: a réplica virtual da sua máquina, com cinemática,
             cursos, comando e pós-processador reais. Cada programa é validado no computador antes de
-            chegar ao chão de fábrica. Machine Kits no NX CAM, simulação no hyperMILL e verificação no Vericut.
+            chegar ao chão de fábrica. Machine Kits, simulação de máquina e verificação no Vericut.
           </p>
 
           <a
@@ -152,7 +152,7 @@ const GemeoDigital = () => {
                 de limites e erros de código G.
               </p>
               <p className="text-white/70 leading-relaxed mb-4">
-                A Fanaxis configura Machine Kits no NX CAM e integra soluções como o Vericut para
+                A Fanaxis configura Machine Kits e integra soluções como o Vericut para
                 criar gêmeos digitais de alta fidelidade de máquinas 5 eixos como Hermle, DMG Mori,
                 Grob, Mazak e Okuma.
               </p>
@@ -272,7 +272,7 @@ const GemeoDigital = () => {
               </div>
               <div className="bg-card border border-white/10 p-6">
                 <p translate="no" className="notranslate font-display text-3xl text-[#FE731A]">4h → 2,5h</p>
-                <p className="text-sm text-white/60 mt-2">Ferramenta de estampo em P20 · reprogramada e simulada no NX CAM · ciclo −37,5%</p>
+                <p className="text-sm text-white/60 mt-2">Ferramenta de estampo em P20 · reprogramada e simulada no software CAM · ciclo −37,5%</p>
               </div>
               <Link to="/#projetos" className="sm:col-span-2 text-sm text-[#FE731A] hover:text-white inline-flex items-center gap-2">
                 Ver os vídeos dos casos <ArrowRight className="w-4 h-4" />
@@ -289,8 +289,8 @@ const GemeoDigital = () => {
             {[
                 { q: "O que são gêmeos digitais?", a: "Gêmeos digitais são réplicas virtuais de algo físico que se comportam como o original. Na usinagem CNC, o gêmeo digital da máquina reproduz geometria, cinemática, cursos, comando e pós-processador, permitindo validar programas no computador com resultado igual ao da máquina real." },
                 { q: "Gêmeo digital é o mesmo que a simulação do software CAM?", a: "Não. A simulação comum do CAM mostra a trajetória da ferramenta. O gêmeo digital simula o código NC pós-processado na máquina virtual completa, que é o que revela colisões com cabeçote e mesa, fins de curso e erros de pós-processador." },
-                { q: "Quais máquinas e comandos podem ter um gêmeo digital?", a: "Centros de usinagem de 3, 4 e 5 eixos e tornos, inclusive máquinas mais antigas. Os comandos mais comuns são Siemens Sinumerik, Heidenhain e Fanuc. Já trabalhamos com máquinas Hermle, DMG MORI, Grob, Mazak e Okuma." },
-                { q: "Preciso trocar meu software CAM para usar gêmeos digitais?", a: "Não necessariamente. Trabalhamos com NX CAM (Machine Kits) e hyperMILL, e o Vericut verifica programas de qualquer CAM. A solução é definida a partir do que a empresa já usa." },
+                { q: "Quais máquinas e comandos podem ter um gêmeo digital?", a: "Centros de usinagem de 3, 4 e 5 eixos e tornos, inclusive máquinas mais antigas. Os comandos mais comuns são SINUMERIK, Heidenhain e Fanuc. Já trabalhamos com máquinas Hermle, DMG MORI, Grob, Mazak e Okuma." },
+                { q: "Preciso trocar meu software CAM para usar gêmeos digitais?", a: "Não necessariamente. Trabalhamos com diferentes ambientes CAM, e o Vericut pode verificar programas gerados por vários sistemas. A solução é definida a partir do que a empresa já usa." },
                 { q: "Quais resultados um gêmeo digital pode trazer?", a: "Além de evitar colisões, ele permite otimizar o processo com segurança antes de ocupar a máquina. Em projetos reais da FANAXIS, o ciclo de um rotor macho caiu de 7 h para 3 h e o de uma ferramenta de estampo em P20, de 4 h para 2,5 h." }
             ].map((f) => (
               <details key={f.q} className="group py-5">
